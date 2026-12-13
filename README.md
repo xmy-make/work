@@ -74,10 +74,22 @@ T10 [PASS] [异常] 不存在的物件更新安全无副作用
 
 ## 截图与录屏
 
-- 运行截图目录：`docs/evidence/`（界面截图与测试结果日志）。
-- 演示录屏：`docs/evidence/演示录屏说明.md`，描述“新建→选物件→调整→冲突→保存→重启→恢复”的完整流程与录制要点。
+全部实证材料已采集并存放于 `docs/evidence/`，均为在 DevEco Studio 模拟器运行本应用的真实画面：
 
-> 说明：截图与录屏为在真机/模拟器运行应用后采集的实证材料；如目录中尚无图片文件，请按上述流程在 DevEco Studio 模拟器或真机运行并补拍，文件命名见演示录屏说明。
+| 文件 | 内容 |
+|---|---|
+| `01-plan-list.png` | 方案列表（新建前，0 个方案） |
+| `02-template-select.png` | 新建空间：命名 + 2 种底图选择 |
+| `03-editor-add.png` | 编辑页：8 种物件目录 + 画布 |
+| `04-editor-drag.png` | 拖动物件与选中高亮 |
+| `05-editor-conflict.png` | 明显重叠红色高亮 + 冲突提示 |
+| `06-after-restart.png` | 重启后方案列表，布局完整恢复 |
+| `07-editor-bounds.png` | 越界红色高亮 + 提示条 |
+| `演示录屏.mp4` | 2.9 MB / 75 秒完整流程录屏 |
+| `fig2-1-architecture.png` / `fig3-1-flow.png` | 系统架构图与业务流程图 |
+| `test-result.log` | 10 条自动化测试执行结果 |
+
+流程说明见 `docs/evidence/演示录屏说明.md`。
 
 ## 作者
 
